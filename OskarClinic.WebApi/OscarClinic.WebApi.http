@@ -1,0 +1,6 @@
+@OscarClinic.WebApi_HostAddress = http://localhost:5189
+
+GET {{OscarClinic.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

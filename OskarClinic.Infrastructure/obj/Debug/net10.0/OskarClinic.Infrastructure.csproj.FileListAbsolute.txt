@@ -1,0 +1,17 @@
+C:\Users\Карина\OneDrive\Desktop\OskarClinic\OskarClinic.Infrastructure\bin\Debug\net10.0\OskarClinic.Infrastructure.deps.json
+C:\Users\Карина\OneDrive\Desktop\OskarClinic\OskarClinic.Infrastructure\bin\Debug\net10.0\OskarClinic.Infrastructure.dll
+C:\Users\Карина\OneDrive\Desktop\OskarClinic\OskarClinic.Infrastructure\bin\Debug\net10.0\OskarClinic.Infrastructure.pdb
+C:\Users\Карина\OneDrive\Desktop\OskarClinic\OskarClinic.Infrastructure\bin\Debug\net10.0\OskarClinic.Application.dll
+C:\Users\Карина\OneDrive\Desktop\OskarClinic\OskarClinic.Infrastructure\bin\Debug\net10.0\OskarClinic.Domain.dll
+C:\Users\Карина\OneDrive\Desktop\OskarClinic\OskarClinic.Infrastructure\bin\Debug\net10.0\OskarClinic.Application.pdb
+C:\Users\Карина\OneDrive\Desktop\OskarClinic\OskarClinic.Infrastructure\bin\Debug\net10.0\OskarClinic.Domain.pdb
+C:\Users\Карина\OneDrive\Desktop\OskarClinic\OskarClinic.Infrastructure\obj\Debug\net10.0\OskarClinic.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Карина\OneDrive\Desktop\OskarClinic\OskarClinic.Infrastructure\obj\Debug\net10.0\OskarClinic.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Карина\OneDrive\Desktop\OskarClinic\OskarClinic.Infrastructure\obj\Debug\net10.0\OskarClinic.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Карина\OneDrive\Desktop\OskarClinic\OskarClinic.Infrastructure\obj\Debug\net10.0\OskarClinic.Infrastructure.AssemblyInfo.cs
+C:\Users\Карина\OneDrive\Desktop\OskarClinic\OskarClinic.Infrastructure\obj\Debug\net10.0\OskarClinic.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Карина\OneDrive\Desktop\OskarClinic\OskarClinic.Infrastructure\obj\Debug\net10.0\OskarCli.E19E12C4.Up2Date
+C:\Users\Карина\OneDrive\Desktop\OskarClinic\OskarClinic.Infrastructure\obj\Debug\net10.0\OskarClinic.Infrastructure.dll
+C:\Users\Карина\OneDrive\Desktop\OskarClinic\OskarClinic.Infrastructure\obj\Debug\net10.0\refint\OskarClinic.Infrastructure.dll
+C:\Users\Карина\OneDrive\Desktop\OskarClinic\OskarClinic.Infrastructure\obj\Debug\net10.0\OskarClinic.Infrastructure.pdb
+C:\Users\Карина\OneDrive\Desktop\OskarClinic\OskarClinic.Infrastructure\obj\Debug\net10.0\ref\OskarClinic.Infrastructure.dll
