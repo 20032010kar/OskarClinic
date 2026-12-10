@@ -1,6 +1,6 @@
 <Solution>
   <Folder Name="/OskarClinic.WebApi/">
-    <Project Path="OskarClinic.WebApi/OscarClinic.WebApi.csproj" />
+    <Project Path="OskarClinic.WebApi/OsKarClinic.WebApi.csproj" />
   </Folder>
   <Project Path="OskarClinic.Application/OskarClinic.Application.csproj" />
   <Project Path="OskarClinic.Domain/OskarClinic.Domain.csproj" />

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OscarClinic.WebApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+eb67e71994803512c2614c01cff007ec9c62601f")]
 [assembly: System.Reflection.AssemblyProductAttribute("OscarClinic.WebApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OscarClinic.WebApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

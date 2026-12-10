@@ -5,6 +5,7 @@ C:\Users\Карина\OneDrive\Desktop\OskarClinic\OskarClinic.Domain\obj\Debug\
 C:\Users\Карина\OneDrive\Desktop\OskarClinic\OskarClinic.Domain\obj\Debug\net10.0\OskarClinic.Domain.AssemblyInfoInputs.cache
 C:\Users\Карина\OneDrive\Desktop\OskarClinic\OskarClinic.Domain\obj\Debug\net10.0\OskarClinic.Domain.AssemblyInfo.cs
 C:\Users\Карина\OneDrive\Desktop\OskarClinic\OskarClinic.Domain\obj\Debug\net10.0\OskarClinic.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Карина\OneDrive\Desktop\OskarClinic\OskarClinic.Domain\obj\Debug\net10.0\OskarClinic.Domain.sourcelink.json
 C:\Users\Карина\OneDrive\Desktop\OskarClinic\OskarClinic.Domain\obj\Debug\net10.0\OskarClinic.Domain.dll
 C:\Users\Карина\OneDrive\Desktop\OskarClinic\OskarClinic.Domain\obj\Debug\net10.0\refint\OskarClinic.Domain.dll
 C:\Users\Карина\OneDrive\Desktop\OskarClinic\OskarClinic.Domain\obj\Debug\net10.0\OskarClinic.Domain.pdb

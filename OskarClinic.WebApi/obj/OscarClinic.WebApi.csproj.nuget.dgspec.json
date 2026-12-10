@@ -746,6 +746,28 @@
         "net10.0": {
           "framework": "net10.0",
           "targetAlias": "net10.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore.Sqlite": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
+            "Microsoft.Extensions.Configuration.Abstractions": {
+              "target": "Package",
+              "version": "[11.0.1, )"
+            },
+            "Microsoft.Extensions.Configuration.Binder": {
+              "target": "Package",
+              "version": "[11.0.1, )"
+            },
+            "Microsoft.Extensions.Options.ConfigurationExtensions": {
+              "target": "Package",
+              "version": "[11.0.1, )"
+            },
+            "System.IdentityModel.Tokens.Jwt": {
+              "target": "Package",
+              "version": "[8.25.0, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",
@@ -1068,6 +1090,9 @@
               "C:\\Users\\Карина\\OneDrive\\Desktop\\OskarClinic\\OskarClinic.Application\\OskarClinic.Application.csproj": {
                 "projectPath": "C:\\Users\\Карина\\OneDrive\\Desktop\\OskarClinic\\OskarClinic.Application\\OskarClinic.Application.csproj"
               },
+              "C:\\Users\\Карина\\OneDrive\\Desktop\\OskarClinic\\OskarClinic.Domain\\OskarClinic.Domain.csproj": {
+                "projectPath": "C:\\Users\\Карина\\OneDrive\\Desktop\\OskarClinic\\OskarClinic.Domain\\OskarClinic.Domain.csproj"
+              },
               "C:\\Users\\Карина\\OneDrive\\Desktop\\OskarClinic\\OskarClinic.Infrastructure\\OskarClinic.Infrastructure.csproj": {
                 "projectPath": "C:\\Users\\Карина\\OneDrive\\Desktop\\OskarClinic\\OskarClinic.Infrastructure\\OskarClinic.Infrastructure.csproj"
               }
@@ -1090,12 +1115,6 @@
         "net10.0": {
           "framework": "net10.0",
           "targetAlias": "net10.0",
-          "dependencies": {
-            "Microsoft.AspNetCore.OpenApi": {
-              "target": "Package",
-              "version": "[10.0.12, )"
-            }
-          },
           "imports": [
             "net461",
             "net462",

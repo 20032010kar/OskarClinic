@@ -47,3 +47,4 @@ C:\Users\Карина\OneDrive\Desktop\OskarClinic\OskarClinic.WebApi\obj\Debug\
 C:\Users\Карина\OneDrive\Desktop\OskarClinic\OskarClinic.WebApi\obj\Debug\net10.0\OscarClinic.WebApi.pdb
 C:\Users\Карина\OneDrive\Desktop\OskarClinic\OskarClinic.WebApi\obj\Debug\net10.0\OscarClinic.WebApi.genruntimeconfig.cache
 C:\Users\Карина\OneDrive\Desktop\OskarClinic\OskarClinic.WebApi\obj\Debug\net10.0\ref\OscarClinic.WebApi.dll
+C:\Users\Карина\OneDrive\Desktop\OskarClinic\OskarClinic.WebApi\obj\Debug\net10.0\OscarClinic.WebApi.sourcelink.json
